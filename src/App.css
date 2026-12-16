@@ -1,14 +1,18 @@
 
+/* =================================
+   NAVBAR
+================================= */
+
 .navbar {
   display: flex;
   align-items: center;
   justify-content: space-between;
   padding: 24px 7%;
-  background: #FAF9F6;
+  background: var(--background);
 }
 
 .navbar-logo {
-  color: #254D3B;
+  color: var(--primary);
   font-size: 20px;
   font-weight: 700;
   text-decoration: none;
@@ -20,13 +24,13 @@
 }
 
 .navbar-links a {
-  color: #242923;
+  color: var(--text);
   text-decoration: none;
   font-size: 14px;
 }
 
 .navbar-button {
-  background: #254D3B;
+  background: var(--primary);
   color: white;
   padding: 13px 22px;
   border-radius: 6px;
@@ -34,9 +38,9 @@
   font-size: 14px;
 }
 
-
-
-/* HERO SECTION */
+/* =================================
+   HERO
+================================= */
 
 .hero {
   min-height: 650px;
@@ -45,7 +49,7 @@
   grid-template-columns: 1fr 0.9fr;
   align-items: center;
   gap: 60px;
-  background: #FAF9F6;
+  background: var(--background);
 }
 
 .hero-content {
@@ -53,7 +57,7 @@
 }
 
 .hero-label {
-  color: #52745E;
+  color: var(--primary);
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 2px;
@@ -64,12 +68,12 @@
   font-size: clamp(48px, 5.5vw, 76px);
   line-height: 1.08;
   font-weight: 400;
-  color: #242923;
+  color: var(--text);
   margin: 25px 0;
 }
 
 .hero h1 span {
-  color: #52745E;
+  color: var(--primary);
   font-style: italic;
 }
 
@@ -89,7 +93,7 @@
 }
 
 .hero-primary {
-  background: #254D3B;
+  background: var(--primary);
   color: white;
   padding: 16px 24px;
   text-decoration: none;
@@ -98,7 +102,7 @@
 }
 
 .hero-secondary {
-  color: #254D3B;
+  color: var(--primary);
   text-decoration: none;
   font-size: 14px;
   font-weight: 600;
@@ -118,7 +122,7 @@
 }
 
 .hero-trust strong {
-  color: #254D3B;
+  color: var(--primary);
   font-size: 15px;
 }
 
@@ -153,12 +157,12 @@
 
 .hero-image-card > span {
   font-size: 28px;
-  color: #52745E;
+  color: var(--primary);
 }
 
 .hero-image-card strong {
   font-size: 14px;
-  color: #254D3B;
+  color: var(--primary);
 }
 
 .hero-image-card p {
@@ -167,35 +171,13 @@
   margin: 5px 0 0;
 }
 
-/* RESPONSIVE DESIGN */
-
-@media (max-width: 768px) {
-  .hero {
-    grid-template-columns: 1fr;
-    padding: 55px 6%;
-    gap: 45px;
-  }
-
-  .hero-image {
-    height: 420px;
-    margin-left: 25px;
-  }
-
-  .hero-image-card {
-    left: -25px;
-  }
-
-  .hero-trust {
-    gap: 25px;
-  }
-}
-
-
-/* SERVICES SECTION */
+/* =================================
+   SERVICES
+================================= */
 
 .services {
   padding: 110px 7%;
-  background: #F0F1E9;
+  background: var(--secondary);
 }
 
 .services-heading {
@@ -204,7 +186,7 @@
 }
 
 .services-heading span {
-  color: #52745E;
+  color: var(--primary);
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 2px;
@@ -215,7 +197,7 @@
   font-size: clamp(36px, 4vw, 52px);
   font-weight: 400;
   line-height: 1.2;
-  color: #242923;
+  color: var(--text);
   margin: 20px 0;
 }
 
@@ -231,7 +213,7 @@
 }
 
 .service-card {
-  background: #FAF9F6;
+  background: var(--background);
   padding: 30px 25px;
   min-height: 260px;
   display: flex;
@@ -245,7 +227,7 @@
 }
 
 .service-number {
-  color: #78917C;
+  color: var(--primary);
   font-size: 13px;
   margin-bottom: 35px;
 }
@@ -254,7 +236,7 @@
   font-family: Georgia, serif;
   font-size: 23px;
   font-weight: 400;
-  color: #254D3B;
+  color: var(--primary);
   margin-bottom: 15px;
 }
 
@@ -266,31 +248,16 @@
 }
 
 .service-card a {
-  color: #254D3B;
+  color: var(--primary);
   text-decoration: none;
   font-size: 12px;
   font-weight: 700;
   margin-top: auto;
 }
 
-@media (max-width: 900px) {
-  .services-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-@media (max-width: 500px) {
-  .services {
-    padding: 75px 6%;
-  }
-
-  .services-grid {
-    grid-template-columns: 1fr;
-  }
-}
-
-
-/* DOCTOR SECTION */
+/* =================================
+   DOCTOR
+================================= */
 
 .doctor {
   padding: 110px 10%;
@@ -298,7 +265,7 @@
   grid-template-columns: 0.9fr 1fr;
   align-items: center;
   gap: 90px;
-  background: #FAF9F6;
+  background: var(--background);
 }
 
 .doctor-image {
@@ -313,7 +280,7 @@
 }
 
 .doctor-label {
-  color: #52745E;
+  color: var(--primary);
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 2px;
@@ -325,15 +292,16 @@
   line-height: 1.2;
   font-weight: 400;
   margin: 22px 0 35px;
+  color: var(--text);
 }
 
 .doctor-content h2 span {
-  color: #52745E;
+  color: var(--primary);
   font-style: italic;
 }
 
 .doctor-content h3 {
-  color: #254D3B;
+  color: var(--primary);
   font-size: 22px;
   margin-bottom: 8px;
 }
@@ -351,14 +319,14 @@
 }
 
 .doctor-experience {
-  color: #52745E;
+  color: var(--primary);
   font-size: 14px;
   margin-bottom: 30px;
 }
 
 .doctor-button {
   display: inline-block;
-  background: #254D3B;
+  background: var(--primary);
   color: white;
   padding: 16px 25px;
   text-decoration: none;
@@ -366,24 +334,13 @@
   font-size: 13px;
 }
 
-@media (max-width: 768px) {
-  .doctor {
-    grid-template-columns: 1fr;
-    padding: 75px 7%;
-    gap: 45px;
-  }
-
-  .doctor-image {
-    height: 420px;
-  }
-}
-
-
-/* APPOINTMENT SECTION */
+/* =================================
+   APPOINTMENT
+================================= */
 
 .appointment {
   padding: 110px 9%;
-  background: #F0F1E9;
+  background: var(--secondary);
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 90px;
@@ -391,7 +348,7 @@
 }
 
 .appointment-label {
-  color: #52745E;
+  color: var(--primary);
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 2px;
@@ -403,11 +360,11 @@
   font-weight: 400;
   line-height: 1.1;
   margin: 25px 0;
-  color: #5ba679;
+  color: var(--text);
 }
 
 .appointment-content h2 span {
-  color: #52745E;
+  color: var(--primary);
   font-style: italic;
 }
 
@@ -422,7 +379,7 @@
   flex-direction: column;
   gap: 10px;
   margin-top: 40px;
-  color: #254D3B;
+  color: var(--primary);
 }
 
 .appointment-contact span {
@@ -430,7 +387,7 @@
 }
 
 .appointment-form {
-  background: #FAF9F6;
+  background: var(--background);
   padding: 40px;
   display: flex;
   flex-direction: column;
@@ -441,32 +398,55 @@
   font-family: Georgia, serif;
   font-size: 28px;
   font-weight: 400;
-  color: #254D3B;
+  color: var(--primary);
   margin-bottom: 15px;
 }
 
 .appointment-form label {
-  color: #454B44;
+  color: var(--text);
   font-size: 13px;
   font-weight: 600;
 }
 
 .appointment-form input,
 .appointment-form select {
+  display: block;
   width: 100%;
-  padding: 14px;
-  border: 1px solid #E0E3DA;
-  background: rgb(15, 14, 14);
+  min-width: 0;
+  box-sizing: border-box;
+  height: 52px;
+  padding: 0 16px;
+  border: 1px solid #DCE2D9;
+  border-radius: 4px;
+  background: #FFFFFF;
+  color: #242923;
+  -webkit-text-fill-color: #242923;
   font-family: inherit;
   font-size: 14px;
-  outline-color: #52745E;
+  color-scheme: light;
   margin-bottom: 8px;
+}
+
+.appointment-form input::placeholder {
+  color: #92978F;
+  -webkit-text-fill-color: #92978F;
+}
+
+.appointment-form input:focus,
+.appointment-form select:focus {
+  outline: 2px solid var(--primary);
+  border-color: var(--primary);
+}
+
+.appointment-form input:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0 1000px #FFFFFF inset;
+  -webkit-text-fill-color: #242923 !important;
 }
 
 .appointment-form button {
   padding: 17px;
   border: none;
-  background: #254D3B;
+  background: var(--primary);
   color: white;
   font-size: 14px;
   cursor: pointer;
@@ -474,7 +454,7 @@
 }
 
 .appointment-form button:hover {
-  background: #193829;
+  filter: brightness(0.9);
 }
 
 .appointment-form small {
@@ -484,24 +464,13 @@
   margin-top: 8px;
 }
 
-@media (max-width: 768px) {
-  .appointment {
-    grid-template-columns: 1fr;
-    padding: 75px 6%;
-    gap: 40px;
-  }
-
-  .appointment-form {
-    padding: 25px;
-  }
-}
-
-
-/* TESTIMONIALS */
+/* =================================
+   TESTIMONIALS
+================================= */
 
 .testimonials {
   padding: 110px 7%;
-  background: #FAF9F6;
+  background: var(--background);
 }
 
 .testimonials-heading {
@@ -511,7 +480,7 @@
 
 .testimonials-heading span,
 .contact-heading span {
-  color: #52745E;
+  color: var(--primary);
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 2px;
@@ -522,7 +491,7 @@
   font-family: Georgia, serif;
   font-size: clamp(35px, 4vw, 48px);
   font-weight: 400;
-  color: #242923;
+  color: var(--text);
   margin: 18px 0;
 }
 
@@ -539,7 +508,7 @@
 
 .testimonial-card {
   padding: 35px;
-  background: #F0F1E9;
+  background: var(--secondary);
 }
 
 .testimonial-stars {
@@ -563,7 +532,7 @@
 }
 
 .testimonial-author strong {
-  color: #254D3B;
+  color: var(--primary);
   font-size: 14px;
 }
 
@@ -572,11 +541,13 @@
   font-size: 12px;
 }
 
-/* CONTACT */
+/* =================================
+   CONTACT
+================================= */
 
 .contact {
   padding: 100px 7%;
-  background: #F0F1E9;
+  background: var(--secondary);
 }
 
 .contact-heading {
@@ -590,19 +561,19 @@
 }
 
 .contact-grid > div {
-  border-top: 1px solid #D2D9CF;
+  border-top: 1px solid rgba(0, 0, 0, 0.12);
   padding-top: 25px;
 }
 
 .contact-grid span {
-  color: #52745E;
+  color: var(--primary);
   font-size: 11px;
   letter-spacing: 1.5px;
   font-weight: 700;
 }
 
 .contact-grid h3 {
-  color: #254D3B;
+  color: var(--primary);
   font-family: Georgia, serif;
   font-size: 21px;
   font-weight: 400;
@@ -615,10 +586,12 @@
   font-size: 13px;
 }
 
-/* FOOTER */
+/* =================================
+   FOOTER
+================================= */
 
 .footer {
-  background: #254D3B;
+  background: var(--primary);
   color: white;
   padding: 45px 7%;
   display: flex;
@@ -635,30 +608,15 @@
 }
 
 .footer p {
-  color: #D0D9D0;
+  color: rgba(255, 255, 255, 0.8);
   font-size: 12px;
   margin-top: 10px;
 }
 
-/* RESPONSIVE */
+/* =================================
+   MOBILE NAVIGATION
+================================= */
 
-@media (max-width: 768px) {
-  .testimonials-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .contact-grid {
-    grid-template-columns: 1fr;
-    gap: 30px;
-  }
-
-  .footer {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-}
-
-/* Mobile navigation */
 .menu-toggle {
   display: none;
   background: none;
@@ -671,7 +629,7 @@
   display: block;
   width: 25px;
   height: 2px;
-  background: #254D3B;
+  background: var(--primary);
   margin: 6px 0;
   transition: 0.3s;
 }
@@ -680,20 +638,43 @@
   display: none;
 }
 
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 900px) {
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
 @media (max-width: 768px) {
+
+  /* Navbar */
+
   .navbar {
     position: relative;
+    justify-content: flex-end;
     padding: 18px 6%;
+    min-height: 76px;
   }
 
   .navbar-logo {
-    font-size: 17px;
-    max-width: 75%;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: calc(100% - 110px);
+    max-width: none;
+    text-align: center;
+    white-space: nowrap;
+    font-size: clamp(14px, 3.5vw, 18px);
   }
 
   .menu-toggle {
     display: block;
     z-index: 1001;
+    margin-left: auto;
+    flex-shrink: 0;
   }
 
   .navbar-links {
@@ -702,7 +683,7 @@
     top: 100%;
     left: 0;
     width: 100%;
-    background: #FAF9F6;
+    background: var(--background);
     padding: 25px 6%;
     flex-direction: column;
     gap: 24px;
@@ -724,86 +705,21 @@
 
   .mobile-booking {
     display: inline-block;
-    background: #254D3B;
+    background: var(--primary);
     color: white !important;
     padding: 14px 18px;
     text-align: center;
     border-radius: 4px;
   }
-}
 
+  /* Hero */
 
-
-
-/* ==============================
-   APPOINTMENT FORM FIX
-============================== */
-
-.appointment-form input,
-.appointment-form select {
-  display: block;
-  width: 100%;
-  min-width: 0;
-  box-sizing: border-box;
-  height: 52px;
-  padding: 0 16px;
-  background-color: #ffffff !important;
-  color: #242923 !important;
-  -webkit-text-fill-color: #242923;
-  border: 1px solid #DCE2D9;
-  border-radius: 4px;
-  font-family: inherit;
-  font-size: 14px;
-  color-scheme: light;
-}
-
-.appointment-form input::placeholder {
-  color: #92978F;
-  -webkit-text-fill-color: #92978F;
-}
-
-.appointment-form input:focus,
-.appointment-form select:focus {
-  outline: 2px solid #78917C;
-  border-color: #52745E;
-}
-
-/* Handle browser autofill */
-.appointment-form input:-webkit-autofill {
-  -webkit-box-shadow: 0 0 0 1000px #ffffff inset;
-  -webkit-text-fill-color: #242923 !important;
-}
-
-/* ==============================
-   MOBILE ALIGNMENT FIX
-============================== */
-
-@media (max-width: 768px) {
-
-  /* Center the clinic name in navbar */
-  .navbar {
-    position: relative;
-    justify-content: flex-end;
-    min-height: 76px;
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 55px 6%;
+    gap: 45px;
   }
 
-  .navbar-logo {
-    position: absolute;
-    left: 50%;
-    transform: translateX(-50%);
-    width: calc(100% - 110px);
-    max-width: none;
-    text-align: center;
-    white-space: nowrap;
-    font-size: clamp(14px, 3.5vw, 18px);
-  }
-
-  .menu-toggle {
-    margin-left: auto;
-    flex-shrink: 0;
-  }
-
-  /* Center hero content */
   .hero-content {
     width: 100%;
     max-width: none;
@@ -833,5 +749,189 @@
   .hero-trust {
     justify-content: center;
     text-align: center;
+    gap: 25px;
+  }
+
+  .hero-image {
+    height: 420px;
+    margin-left: 25px;
+  }
+
+  .hero-image-card {
+    left: -25px;
+  }
+
+  /* Services */
+
+  .services {
+    padding: 75px 6%;
+  }
+
+  /* Doctor */
+
+  .doctor {
+    grid-template-columns: 1fr;
+    padding: 75px 7%;
+    gap: 45px;
+  }
+
+  .doctor-image {
+    height: 420px;
+  }
+
+  /* Appointment */
+
+  .appointment {
+    grid-template-columns: 1fr;
+    padding: 75px 6%;
+    gap: 40px;
+  }
+
+  .appointment-form {
+    padding: 25px;
+  }
+
+  /* Testimonials */
+
+  .testimonials {
+    padding: 75px 6%;
+  }
+
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Contact */
+
+  .contact {
+    padding: 75px 6%;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  /* Footer */
+
+  .footer {
+    flex-direction: column;
+    align-items: flex-start;
   }
 }
+
+@media (max-width: 500px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* =================================
+   HOVER EFFECTS & TRANSITIONS
+================================= */
+
+/* Navbar links */
+.navbar-links a {
+  transition: color 0.25s ease;
+}
+
+.navbar-links a:hover {
+  color: var(--accent);
+}
+
+/* Main buttons */
+.navbar-button,
+.hero-primary,
+.doctor-button,
+.appointment-form button,
+.mobile-booking {
+  transition: background-color 0.25s ease,
+              transform 0.25s ease,
+              box-shadow 0.25s ease;
+}
+
+.navbar-button:hover,
+.hero-primary:hover,
+.doctor-button:hover,
+.appointment-form button:hover,
+.mobile-booking:hover {
+  filter: brightness(0.9);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+/* Hero secondary link */
+.hero-secondary {
+  transition: color 0.25s ease;
+}
+
+.hero-secondary:hover {
+  color: var(--accent);
+}
+
+/* Service cards */
+.service-card {
+  transition: transform 0.3s ease,
+              box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Service links */
+.service-card a {
+  transition: color 0.25s ease;
+}
+
+.service-card a:hover {
+  color: var(--accent);
+}
+
+/* Doctor image */
+.doctor-image img,
+.hero-image img {
+  transition: transform 0.4s ease;
+}
+
+/* Form fields */
+.appointment-form input,
+.appointment-form select {
+  transition: border-color 0.2s ease,
+              box-shadow 0.2s ease;
+}
+
+.appointment-form input:hover,
+.appointment-form select:hover {
+  border-color: var(--accent);
+}
+
+.appointment-form input:focus,
+.appointment-form select:focus {
+  box-shadow: 0 0 0 3px rgba(82, 116, 94, 0.12);
+}
+
+/* Contact details */
+.contact-grid > div {
+  transition: border-color 0.25s ease,
+              transform 0.25s ease;
+}
+
+.contact-grid > div:hover {
+  border-color: var(--accent);
+  transform: translateY(-4px);
+}
+
+/* Accessibility: respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+

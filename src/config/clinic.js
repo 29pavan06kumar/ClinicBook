@@ -24,12 +24,18 @@ const clinic = {
     sunday: "Closed",
   },
 
+  images: {
+  hero: "/images/clinic-hero.jpg",
+  doctor: "/images/doctor.jpg",
+},
+
   theme: {
-    primary: "#254D3B",
-    secondary: "#DCE6D9",
-    background: "#FAF9F6",
-    text: "#242923",
-  },
+  primary: "#254D3B",
+  secondary: "#DCE6D9",
+  accent: "#C47A45",
+  background: "#FAF9F6",
+  text: "#242923",
+},
 
   services: [
     {

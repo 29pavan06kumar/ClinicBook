@@ -1,12 +1,13 @@
 
 import clinic from "../config/clinic";
 
+
 function Doctor() {
   return (
     <section className="doctor" id="doctor">
       <div className="doctor-image">
         <img
-          src={clinic.doctor.image}
+          src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=900"
           alt={clinic.doctor.name}
         />
       </div>
